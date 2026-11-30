@@ -1,3 +1,5 @@
+> **Archived:** This single-shot Semantic Kernel 1.39 demo is archived for historical reference. For current agent evaluation and observability work, see [hyeonsangjeon/ai-genius-s6e2-demo](https://github.com/hyeonsangjeon/ai-genius-s6e2-demo).
+
 # Multi-Agent Orchestration Observability
 
 **Before/After demo: Transform black-box multi-agent orchestration into transparent, loggable, overridable routing with self-reflection.**
